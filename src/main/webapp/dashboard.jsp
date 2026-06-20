@@ -1,16 +1,12 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
 <html>
 <head>
-<title>Product Management</title>
+<meta charset="UTF-8">
+<title>Insert title here</title>
 </head>
 <body>
 
-<h2>Product Management System</h2>
-
-<a href="addProduct.jsp">Add Product</a>
-<br><br>
-
-<a href="saveProduct.jsp">View Products</a>
-
 </body>
 </html>
-
